@@ -4,11 +4,11 @@ names.forEach(name => {
     console.log(name.charAt(0));
 });
 
-const namesLenght = names.map(name => {
+const namesLength = names.map(name => {
     return name.length;
 });
 
-console.log(namesLenght);
+console.log(namesLength);
 
 const user = {
     id: 0,
